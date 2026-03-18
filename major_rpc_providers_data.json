@@ -1,0 +1,440 @@
+{
+  "projects": [
+    {
+      "id": "alchemy",
+      "name": "Alchemy",
+      "description": "Developer platform providing blockchain APIs, node infrastructure, and tooling",
+      "website": "https://www.alchemy.com",
+      "x": "https://x.com/AlchemyPlatform",
+      "avatar": "https://avatars.githubusercontent.com/u/29340753",
+      "topics": [
+        "RPC providers",
+        "APIs",
+        "Web3 Infrastructure"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "arbitrum",
+        "optimism",
+        "base",
+        "solana"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "quicknode",
+      "name": "QuickNode",
+      "description": "High-performance blockchain infrastructure and RPC endpoints",
+      "website": "https://www.quicknode.com",
+      "x": "https://x.com/QuickNode",
+      "avatar": "https://avatars.githubusercontent.com/u/48955719",
+      "topics": [
+        "RPC providers",
+        "Nodes",
+        "Web3 Infrastructure"
+      ],
+      "networks": [
+        "ethereum",
+        "solana",
+        "polygon",
+        "bnb-chain",
+        "base"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "chainstack",
+      "name": "Chainstack",
+      "description": "Managed blockchain services and node infrastructure",
+      "website": "https://chainstack.com",
+      "x": "https://x.com/chainstack",
+      "avatar": "https://chainstack.com/assets/images/favicon.png",
+      "topics": [
+        "Nodes",
+        "DevOps",
+        "Web3 Infrastructure"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "bnb-chain",
+        "avalanche"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "infura",
+      "name": "Infura",
+      "description": "Blockchain infrastructure and API services by Consensys",
+      "website": "https://www.infura.io",
+      "x": "https://x.com/infura_io",
+      "avatar": "https://avatars.githubusercontent.com/u/17100608",
+      "topics": [
+        "RPC providers",
+        "APIs",
+        "Storage"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "arbitrum",
+        "optimism"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "ankr",
+      "name": "Ankr",
+      "description": "Decentralized Web3 infrastructure and RPC services",
+      "website": "https://www.ankr.com",
+      "x": "https://x.com/ankr",
+      "avatar": "https://avatars.githubusercontent.com/u/40524929",
+      "topics": [
+        "RPC providers",
+        "Staking",
+        "Web3 Infrastructure"
+      ],
+      "networks": [
+        "ethereum",
+        "bnb-chain",
+        "polygon",
+        "avalanche",
+        "base"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "blockdaemon",
+      "name": "Blockdaemon",
+      "description": "Enterprise blockchain infrastructure and node management",
+      "website": "https://www.blockdaemon.com",
+      "x": "https://x.com/BlockdaemonHQ",
+      "avatar": "https://avatars.githubusercontent.com/u/47743058",
+      "topics": [
+        "Enterprise Nodes",
+        "Staking"
+      ],
+      "networks": [
+        "ethereum",
+        "solana",
+        "polkadot",
+        "avalanche"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "tenderly",
+      "name": "Tenderly",
+      "description": "Smart contract debugging, monitoring, and simulation platform",
+      "website": "https://tenderly.co",
+      "x": "https://x.com/TenderlyApp",
+      "avatar": "https://avatars.githubusercontent.com/u/43802348",
+      "topics": [
+        "Monitoring",
+        "Debugging",
+        "Dev Tools"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "arbitrum",
+        "optimism"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "helius",
+      "name": "Helius",
+      "description": "Solana-focused developer platform and RPC infrastructure",
+      "website": "https://www.helius.dev",
+      "x": "https://x.com/heliuslabs",
+      "avatar": "https://avatars.githubusercontent.com/u/106243846",
+      "topics": [
+        "RPC providers",
+        "APIs",
+        "Solana Infrastructure"
+      ],
+      "networks": [
+        "solana"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "drpc",
+      "name": "dRPC",
+      "description": "Decentralized RPC aggregation platform",
+      "website": "https://drpc.org",
+      "x": "https://x.com/dRPCnetwork",
+      "avatar": "https://avatars.githubusercontent.com/u/119558653",
+      "topics": [
+        "Decentralized RPC providers"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "arbitrum"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "moralis",
+      "name": "Moralis",
+      "description": "Web3 backend infrastructure and APIs",
+      "website": "https://moralis.io",
+      "x": "https://x.com/MoralisWeb3",
+      "avatar": "https://avatars.githubusercontent.com/u/81419664",
+      "topics": [
+        "APIs",
+        "Web3 Backend"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "bnb-chain",
+        "avalanche"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "pocket-network",
+      "name": "Pocket Network",
+      "description": "Decentralized RPC network powered by token incentives",
+      "website": "https://www.pokt.network",
+      "x": "https://x.com/POKTnetwork",
+      "avatar": "https://avatars.githubusercontent.com/u/68517055",
+      "topics": [
+        "Decentralized RPC providers"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "solana"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "lava-network",
+      "name": "Lava Network",
+      "description": "Decentralized RPC and data access network",
+      "website": "https://www.lavanet.xyz",
+      "x": "https://x.com/lavanetxyz",
+      "avatar": "https://avatars.githubusercontent.com/u/135484901",
+      "topics": [
+        "Decentralized Infrastructure"
+      ],
+      "networks": [
+        "ethereum",
+        "cosmos",
+        "polygon"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "getblock",
+      "name": "GetBlock",
+      "description": "Blockchain node provider offering RPC endpoints",
+      "website": "https://getblock.io",
+      "x": "https://x.com/getblockio",
+      "avatar": "https://getblock.io/favicon.ico",
+      "topics": [
+        "RPC providers",
+        "Nodes"
+      ],
+      "networks": [
+        "ethereum",
+        "bnb-chain",
+        "polygon",
+        "avalanche"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "tatum",
+      "name": "Tatum",
+      "description": "Web3 development platform with APIs and SDKs",
+      "website": "https://tatum.io",
+      "x": "https://x.com/tatum_io",
+      "avatar": "https://avatars.githubusercontent.com/u/59910118",
+      "topics": [
+        "APIs",
+        "SDKs",
+        "Web3 Dev"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "bnb-chain",
+        "solana"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "blast",
+      "name": "Blast",
+      "description": "Blockchain infrastructure and API platform",
+      "website": "https://blastapi.io",
+      "x": "https://x.com/BlastAPI",
+      "avatar": "https://blastapi.io/favicon.ico",
+      "topics": [
+        "RPC providers",
+        "APIs"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "bnb-chain"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "nownodes",
+      "name": "NOWNodes",
+      "description": "Blockchain-as-a-service and node provider",
+      "website": "https://nownodes.io",
+      "x": "https://x.com/NOWNodes",
+      "avatar": "https://nownodes.io/favicon.ico",
+      "topics": [
+        "Nodes",
+        "RPC providers"
+      ],
+      "networks": [
+        "ethereum",
+        "bnb-chain",
+        "polygon",
+        "avalanche"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "bware-labs",
+      "name": "Bware Labs",
+      "description": "Web3 infrastructure provider and decentralized RPC",
+      "website": "https://bwarelabs.com",
+      "x": "https://x.com/BwareLabs",
+      "avatar": "https://avatars.githubusercontent.com/u/87840562",
+      "topics": [
+        "RPC providers",
+        "Web3 Infrastructure"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "multiversx"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "figment",
+      "name": "Figment",
+      "description": "Institutional staking and blockchain infrastructure",
+      "website": "https://figment.io",
+      "x": "https://x.com/Figment_io",
+      "avatar": "https://avatars.githubusercontent.com/u/33743765",
+      "topics": [
+        "Staking",
+        "Enterprise Infrastructure"
+      ],
+      "networks": [
+        "ethereum",
+        "solana",
+        "cosmos",
+        "polkadot"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "allnodes",
+      "name": "Allnodes",
+      "description": "Non-custodial staking and node hosting platform",
+      "website": "https://www.allnodes.com",
+      "x": "https://x.com/allnodes",
+      "avatar": "https://www.allnodes.com/favicon.ico",
+      "topics": [
+        "Staking",
+        "Nodes"
+      ],
+      "networks": [
+        "ethereum",
+        "solana",
+        "polkadot"
+      ],
+      "tokens": []
+    },
+    {
+      "id": "publicnode",
+      "name": "PublicNode",
+      "description": "Free public RPC endpoints for developers",
+      "website": "https://publicnode.com",
+      "x": "https://x.com/PublicNode",
+      "avatar": "https://publicnode.com/favicon.ico",
+      "topics": [
+        "Public RPC providers"
+      ],
+      "networks": [
+        "ethereum",
+        "polygon",
+        "bnb-chain"
+      ],
+      "tokens": []
+    }
+  ],
+  "tokens": [],
+  "blockchains": [
+    {
+      "id": "ethereum",
+      "name": "Ethereum",
+      "website": "https://ethereum.org"
+    },
+    {
+      "id": "polygon",
+      "name": "Polygon",
+      "website": "https://polygon.technology"
+    },
+    {
+      "id": "arbitrum",
+      "name": "Arbitrum",
+      "website": "https://arbitrum.io"
+    },
+    {
+      "id": "optimism",
+      "name": "Optimism",
+      "website": "https://optimism.io"
+    },
+    {
+      "id": "base",
+      "name": "Base",
+      "website": "https://base.org"
+    },
+    {
+      "id": "solana",
+      "name": "Solana",
+      "website": "https://solana.com"
+    },
+    {
+      "id": "bnb-chain",
+      "name": "BNB Chain",
+      "website": "https://www.bnbchain.org"
+    },
+    {
+      "id": "avalanche",
+      "name": "Avalanche",
+      "website": "https://avax.network"
+    },
+    {
+      "id": "polkadot",
+      "name": "Polkadot",
+      "website": "https://polkadot.network"
+    },
+    {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "website": "https://cosmos.network"
+    },
+    {
+      "id": "multiversx",
+      "name": "MultiversX",
+      "website": "https://multiversx.com"
+    }
+  ]
+}
